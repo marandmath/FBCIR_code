@@ -204,19 +204,21 @@ variables.
 
 ## Citing this work
 
-[*Physica D: Nonlinear Phenomena*] [[arXiv](https://arxiv.org/abs/2510.21889)]
+[[Physica D: Nonlinear Phenomena](https://doi.org/10.1016/j.physd.2026.135405)] [[arXiv](https://arxiv.org/abs/2510.21889)]
 
 BibTeX Entry:
 ```
 @article{andreou2026bridging,
-  title   = {Bridging Prediction and Attribution: Identifying Forward and
-             Backward Causal Influence Ranges Using Assimilative Causal
-             Inference},
-  author  = {Andreou, Marios and Chen, Nan},
-  journal = {arXiv preprint arXiv:2510.21889},
-  year    = {2026},
-  doi     = {10.48550/arXiv.2510.21889},
-  url     = {https://arxiv.org/abs/2510.21889}
+  title = "{Bridging Prediction and Attribution: Identifying Forward and Backward Causal Influence Ranges Using Assimilative Causal Inference}",
+  author = "Andreou, Marios and Chen, Nan",
+  journal = "Physica D: Nonlinear Phenomena",
+  ISSN = "0167-2789",
+  publisher = "Elsevier BV",
+  pages = "135405",
+  year = "2026",
+  month = "Sept",
+  DOI = "10.1016/j.physd.2026.135405",
+  URL = "https://www.sciencedirect.com/science/article/pii/S0167278926003015"
 }
 ```
 
