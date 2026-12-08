@@ -1,6 +1,6 @@
-# MATLAB Codebase for "Bridging Prediction and Attribution: Identifying Forward and Backward Causal Influence Ranges Using Assimilative Causal Inference"
+# MATLAB Codebase for "Bridging prediction and attribution: Identifying forward and backward causal influence ranges using assimilative causal inference"
 
-This repository contains the MATLAB code for the paper ["Bridging Prediction and Attribution: Identifying Forward and Backward Causal Influence Ranges Using Assimilative Causal Inference"](https://arxiv.org/abs/2510.21889), by [Marios Andreou](https://mariosandreou.short.gy/Homepage) and [Nan Chen](https://people.math.wisc.edu/~nchen29/), currently under review in _Physica D: Nonlinear Phenomena_.
+This repository contains the MATLAB code for the paper ["Bridging prediction and attribution: Identifying forward and backward causal influence ranges using assimilative causal inference"](https://doi.org/10.1016/j.physd.2026.135405), by [Marios Andreou](https://mariosandreou.short.gy/Homepage) and [Nan Chen](https://people.math.wisc.edu/~nchen29/), published in _Physica D: Nonlinear Phenomena_.
 
 The MATLAB codebase was written and tested on version R2024b.
 
@@ -209,14 +209,15 @@ variables.
 BibTeX Entry:
 ```
 @article{andreou2026bridging,
-  title = "{Bridging Prediction and Attribution: Identifying Forward and Backward Causal Influence Ranges Using Assimilative Causal Inference}",
+  title = "{Bridging prediction and attribution: Identifying forward and backward causal influence ranges using assimilative causal inference}",
   author = "Andreou, Marios and Chen, Nan",
   journal = "Physica D: Nonlinear Phenomena",
   ISSN = "0167-2789",
   publisher = "Elsevier BV",
+  volume = "498",
   pages = "135405",
   year = "2026",
-  month = "Sept",
+  month = Dec,
   DOI = "10.1016/j.physd.2026.135405",
   URL = "https://www.sciencedirect.com/science/article/pii/S0167278926003015"
 }
